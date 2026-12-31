@@ -1,0 +1,14 @@
+[
+ {"id":"escreve","dur":4.5,"texto":"extreme close-up of a ballpoint pen writing on paper, dry friction scratch, continuous strokes, no voice, no music"},
+ {"id":"whoosh","dur":0.9,"texto":"fast clean cinematic whoosh transition, short, airy, no music"},
+ {"id":"mergulho","dur":1.4,"texto":"deep dive whoosh with sub bass rumble, camera plunging into liquid, no music"},
+ {"id":"clique","dur":0.6,"texto":"tiny steel ball snapping into a metal socket, tight precise click, macro"},
+ {"id":"gosma","dur":2.4,"texto":"thick viscous sticky liquid slowly stretching and dripping, macro squelch, wet"},
+ {"id":"rola","dur":3.0,"texto":"small metal ball rolling through thick wet ink on paper, smooth wet rolling, macro, continuous"},
+ {"id":"carimbo","dur":0.6,"texto":"soft wet ink stamp pressing on paper, short low thud"},
+ {"id":"floresta","dur":3.6,"texto":"inside giant paper fibers, deep airy cavern ambience, soft paper creaks, no music"},
+ {"id":"ar","dur":2.0,"texto":"air rushing through a tiny hole, suction hiss, close"},
+ {"id":"trava","dur":0.7,"texto":"machine stops abruptly, low dull thud and choke, dry"},
+ {"id":"veloz","dur":3.2,"texto":"racing at high speed along a road, wind rushing past, fast passing whooshes, no engine, no music"},
+ {"id":"scan","dur":0.9,"texto":"bright glassy x-ray scan shimmer sweeping down, short"}
+]
