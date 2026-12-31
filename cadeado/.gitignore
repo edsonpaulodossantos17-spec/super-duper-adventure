@@ -1,0 +1,11 @@
+node_modules/
+saida/
+__pycache__/
+.DS_Store
+# nunca publicar: chave, voz, áudio e vídeo de quem usa
+.env*
+voz.json
+*.mp3
+*.wav
+*.mp4
+*.mov
