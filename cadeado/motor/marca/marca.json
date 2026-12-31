@@ -1,5 +1,5 @@
 {
-  "nome": "MARCA",
+  "nome": "Por Dentro das Coisas",
   "logo": "marca/logo.svg",
   "cor1": "#ff3d17",
   "cor2": "#ffb21a",
@@ -8,5 +8,5 @@
   "cor_ditas": "#cbc9c7",
   "fonte": "Figtree, Avenir Next, Inter, Segoe UI, Arial",
   "arquivo_fonte": "",
-  "rodape": "@suamarca"
+  "rodape": ""
 }
